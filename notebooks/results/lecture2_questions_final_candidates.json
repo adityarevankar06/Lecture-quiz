@@ -1,0 +1,462 @@
+[
+  {
+    "statement": "Registers store data in bytes instead of bits.",
+    "answer": false,
+    "explanation": "Registers store data in bits, which are either zeros or ones.",
+    "concept": "Data storage in registers",
+    "difficulty": "easy",
+    "segment_id": 0,
+    "start": 0.0,
+    "end": 75.0,
+    "nli": {
+      "contradiction": 0.995,
+      "entailment": 0.003,
+      "neutral": 0.947
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment states that registers store data in bits, not bytes.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Registers are the largest storage devices in the hierarchy.",
+    "answer": false,
+    "explanation": "Registers are the smallest storage devices in the hierarchy.",
+    "concept": "Size of storage devices in the hierarchy",
+    "difficulty": "easy",
+    "segment_id": 0,
+    "start": 0.0,
+    "end": 75.0,
+    "nli": {
+      "contradiction": 0.999,
+      "entailment": 0.002,
+      "neutral": 0.999
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "Registers are the smallest storage devices in the hierarchy, not the largest.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "The size of cache is the same as that of registers.",
+    "answer": false,
+    "explanation": "The size of cache is a little bigger than that of registers.",
+    "concept": "Size comparison between registers and cache",
+    "difficulty": "medium",
+    "segment_id": 0,
+    "start": 0.0,
+    "end": 75.0,
+    "nli": {
+      "contradiction": 0.998,
+      "entailment": 0.01,
+      "neutral": 0.998
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The size of the cache is a little bigger than that of the registers.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "As you move down the storage device hierarchy, the size of the devices decreases and the cost per bit increases.",
+    "answer": false,
+    "explanation": "The lecture states the opposite; as you move down, the size increases and the cost per bit increases.",
+    "concept": "Size and cost per bit relationship in storage devices",
+    "difficulty": "easy",
+    "segment_id": 1,
+    "start": 75.0,
+    "end": 175.0,
+    "nli": {
+      "contradiction": 0.987,
+      "entailment": 0.007,
+      "neutral": 0.999
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment states that as you go up the hierarchy, the size of the devices becomes smaller and the cost per bit increases.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Main memory, such as RAM, is more expensive than secondary storage devices because it is slower.",
+    "answer": false,
+    "explanation": "The lecture states that main memory is more expensive and faster, not slower.",
+    "concept": "Cost and access time relationship in main memory and secondary storage",
+    "difficulty": "medium",
+    "segment_id": 1,
+    "start": 75.0,
+    "end": 175.0,
+    "nli": {
+      "contradiction": 0.504,
+      "entailment": 0.005,
+      "neutral": 0.999
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment states that main memory is fast but expensive, while secondary storage devices are slower but cheaper.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Registers are the smallest in size, but their access time is the slowest in the storage device hierarchy.",
+    "answer": false,
+    "explanation": "The lecture states that registers are the smallest in size and have the fastest access time.",
+    "concept": "Size and access time relationship in storage devices",
+    "difficulty": "medium",
+    "segment_id": 1,
+    "start": 75.0,
+    "end": 175.0,
+    "nli": {
+      "contradiction": 0.996,
+      "entailment": 0.002,
+      "neutral": 0.999
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment states that registers have the fastest access time, not the slowest.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Data and programs are loaded into main memory from secondary memory when they need to be executed.",
+    "answer": true,
+    "explanation": "The segment states that data and programs are loaded into main memory for execution, while they reside in secondary memory otherwise.",
+    "concept": "Role of main and secondary memory",
+    "difficulty": "easy",
+    "segment_id": 2,
+    "start": 175.0,
+    "end": 282.0,
+    "nli": {
+      "contradiction": 0.987,
+      "entailment": 0.998,
+      "neutral": 0.998
+    },
+    "flag": null,
+    "judge": "TRUE",
+    "evidence": "The segment states that data and programs are loaded into main memory from secondary memory when they need to be executed.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Secondary memory is volatile, meaning the data stored there will be lost when the power is turned off.",
+    "answer": false,
+    "explanation": "Main memory is volatile, not secondary memory. Secondary memory typically refers to non-volatile storage like hard drives or SSDs.",
+    "concept": "Difference between main and secondary memory properties",
+    "difficulty": "medium",
+    "segment_id": 2,
+    "start": 175.0,
+    "end": 282.0,
+    "nli": {
+      "contradiction": 0.966,
+      "entailment": 0.003,
+      "neutral": 0.999
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment states that main memory is volatile, not secondary memory.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Having more books on the table means the computer can read more books at once.",
+    "answer": false,
+    "explanation": "The table is used for reading, not storing multiple books. The number of books on the table does not determine how many can be read at once.",
+    "concept": "Accessing data from RAM",
+    "difficulty": "medium",
+    "segment_id": 3,
+    "start": 282.0,
+    "end": 362.0,
+    "nli": {
+      "contradiction": 0.987,
+      "entailment": 0.005,
+      "neutral": 0.999
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment explains that books (data) are moved from secondary memory (bookshelf) to main memory (table) for reading, not that more books on the table allow reading more at once.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "A larger main memory means the computer can execute fewer programs at once.",
+    "answer": false,
+    "explanation": "A larger main memory allows more programs to be loaded and executed simultaneously, improving performance.",
+    "concept": "Main memory capacity and its impact on program execution",
+    "difficulty": "medium",
+    "segment_id": 4,
+    "start": 362.0,
+    "end": 431.0,
+    "nli": {
+      "contradiction": 0.988,
+      "entailment": 0.006,
+      "neutral": 0.999
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment explains that a larger main memory allows for more things to be loaded and the computer to work faster, not slower.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "If a computer has a small main memory, it will perform faster than a computer with a large main memory.",
+    "answer": false,
+    "explanation": "A smaller main memory would actually make the computer slower because fewer programs can be loaded and executed simultaneously.",
+    "concept": "Main memory capacity and its impact on computer performance",
+    "difficulty": "easy",
+    "segment_id": 4,
+    "start": 362.0,
+    "end": 431.0,
+    "nli": {
+      "contradiction": 0.979,
+      "entailment": 0.04,
+      "neutral": 0.998
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment states that a computer with a smaller main memory will be slower, not faster.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "The size of the main memory does not affect how many programs can be loaded and executed at once.",
+    "answer": false,
+    "explanation": "The size of the main memory directly impacts how many programs can be loaded and executed simultaneously, affecting the computer's performance.",
+    "concept": "Main memory capacity and its impact on program execution",
+    "difficulty": "medium",
+    "segment_id": 4,
+    "start": 362.0,
+    "end": 431.0,
+    "nli": {
+      "contradiction": 0.988,
+      "entailment": 0.077,
+      "neutral": 0.997
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment explains that the size of the main memory affects how many things can be loaded and executed at once.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Non-volatile memory, such as NVRAM, retains its contents even without a power supply.",
+    "answer": true,
+    "explanation": "Non-volatile memory, such as NVRAM, retains its contents even when the power supply is removed due to its battery backup.",
+    "concept": "Non-volatile memory",
+    "difficulty": "easy",
+    "segment_id": 5,
+    "start": 431.0,
+    "end": 591.0,
+    "nli": {
+      "contradiction": 1.0,
+      "entailment": 0.998,
+      "neutral": 0.999
+    },
+    "flag": null,
+    "judge": "TRUE",
+    "evidence": "NVRAM retains its contents even when the power is removed.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Electronic disks are faster than registers in accessing data.",
+    "answer": false,
+    "explanation": "Electronic disks are slower than registers in accessing data.",
+    "concept": "Speed of accessing different storage devices",
+    "difficulty": "medium",
+    "segment_id": 0,
+    "start": 0.0,
+    "end": 75.0,
+    "nli": {
+      "contradiction": 0.455,
+      "entailment": 0.39,
+      "neutral": 0.999
+    },
+    "flag": "false statement not clearly contradicted (check manually)",
+    "judge": "FALSE",
+    "evidence": "The segment states that registers can be accessed very quickly, while electronic disks are mentioned after registers in the hierarchy, indicating they are slower.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Registers are the most expensive storage device in the hierarchy because they have the fastest access time.",
+    "answer": true,
+    "explanation": "The lecture states that registers are the fastest but also the most expensive in the storage device hierarchy.",
+    "concept": "Cost and access time relationship in storage devices",
+    "difficulty": "easy",
+    "segment_id": 1,
+    "start": 75.0,
+    "end": 175.0,
+    "nli": {
+      "contradiction": 0.955,
+      "entailment": 0.015,
+      "neutral": 0.999
+    },
+    "flag": "true statement not supported by lecture",
+    "judge": "TRUE",
+    "evidence": "The segment states that registers are the smallest in size but have the fastest access time, implying they are the most expensive storage device in the hierarchy.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Magnetic tapes are the least expensive storage device because they have the largest capacity and slowest access time.",
+    "answer": true,
+    "explanation": "The lecture mentions that magnetic tapes are part of the secondary storage devices, which are larger in size and have slower access times compared to main memory, and are therefore less expensive.",
+    "concept": "Cost and access time relationship in storage devices",
+    "difficulty": "hard",
+    "segment_id": 1,
+    "start": 75.0,
+    "end": 175.0,
+    "nli": {
+      "contradiction": 0.996,
+      "entailment": 0.0,
+      "neutral": 0.999
+    },
+    "flag": "true statement not supported by lecture",
+    "judge": "TRUE",
+    "evidence": "The segment states that as you go down the hierarchy, the cost per bit increases and the access time also increases, indicating that magnetic tapes are the least expensive but have the largest capacity and slowest access time.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Main memory is faster than secondary memory because it is used for executing programs, which require quick access.",
+    "answer": true,
+    "explanation": "The segment mentions that main memory is fast but has a limited size, making it suitable for executing programs that require quick access.",
+    "concept": "Performance characteristics of main and secondary memory",
+    "difficulty": "easy",
+    "segment_id": 2,
+    "start": 175.0,
+    "end": 282.0,
+    "nli": {
+      "contradiction": 0.962,
+      "entailment": 0.008,
+      "neutral": 0.999
+    },
+    "flag": "true statement not supported by lecture",
+    "judge": "TRUE",
+    "evidence": "The segment states that main memory is fast and used for execution, implying it is faster than secondary memory for this purpose.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "The bookshelf represents secondary memory and is slower to access than the table, which represents RAM.",
+    "answer": true,
+    "explanation": "The bookshelf is compared to secondary memory, which is slower to access than the table, representing RAM.",
+    "concept": "Access time of memory types",
+    "difficulty": "easy",
+    "segment_id": 3,
+    "start": 282.0,
+    "end": 362.0,
+    "nli": {
+      "contradiction": 0.956,
+      "entailment": 0.004,
+      "neutral": 0.999
+    },
+    "flag": "true statement not supported by lecture",
+    "judge": "TRUE",
+    "evidence": "The bookshelf represents secondary memory and is slower to access than the table, which represents RAM.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Secondary memory is used for executing programs and storing data temporarily, just like main memory.",
+    "answer": false,
+    "explanation": "Secondary memory is used for storing data and programs that are not currently being executed, while main memory is used for executing programs and storing data temporarily.",
+    "concept": "Difference between main memory and secondary memory",
+    "difficulty": "easy",
+    "segment_id": 4,
+    "start": 362.0,
+    "end": 431.0,
+    "nli": {
+      "contradiction": 0.013,
+      "entailment": 0.012,
+      "neutral": 0.998
+    },
+    "flag": "false statement not clearly contradicted (check manually)",
+    "judge": "FALSE",
+    "evidence": "The segment explains that secondary memory is used for loading things into main memory, not for executing programs and storing data temporarily like main memory.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Having more RAM in a computer means the computer can work faster because it can handle more data at once.",
+    "answer": true,
+    "explanation": "A computer with more RAM can load more programs and data into main memory, allowing for faster execution and processing.",
+    "concept": "Main memory capacity and its impact on computer performance",
+    "difficulty": "easy",
+    "segment_id": 4,
+    "start": 362.0,
+    "end": 431.0,
+    "nli": {
+      "contradiction": 0.009,
+      "entailment": 0.006,
+      "neutral": 0.999
+    },
+    "flag": "true statement not supported by lecture",
+    "judge": "TRUE",
+    "evidence": "The segment explains that a larger main memory (RAM) allows for more things to be loaded and processed at once, making the computer work faster.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Without a power supply, the contents of main memory will be retained.",
+    "answer": false,
+    "explanation": "Without a power supply, the contents of main memory will be erased or removed.",
+    "concept": "Volatile memory",
+    "difficulty": "medium",
+    "segment_id": 5,
+    "start": 431.0,
+    "end": 591.0,
+    "nli": {
+      "contradiction": 0.997,
+      "entailment": 0.992,
+      "neutral": 0.998
+    },
+    "flag": "marked false but lecture seems to support it",
+    "judge": "FALSE",
+    "evidence": "The segment explains that main memory is volatile and will lose its contents when the power is removed.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Main memory is non-volatile and retains its contents even when the power is removed.",
+    "answer": false,
+    "explanation": "Main memory is volatile and loses its contents when the power is removed.",
+    "concept": "Volatile memory",
+    "difficulty": "easy",
+    "segment_id": 5,
+    "start": 431.0,
+    "end": 591.0,
+    "nli": {
+      "contradiction": 1.0,
+      "entailment": 0.995,
+      "neutral": 0.998
+    },
+    "flag": "marked false but lecture seems to support it",
+    "judge": "FALSE",
+    "evidence": "The segment explains that main memory is volatile and loses its contents when the power is removed.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Registers and cache are examples of non-volatile memory.",
+    "answer": false,
+    "explanation": "Registers and cache are examples of volatile memory, as they lose their contents when the power is removed.",
+    "concept": "Volatile memory",
+    "difficulty": "medium",
+    "segment_id": 5,
+    "start": 431.0,
+    "end": 591.0,
+    "nli": {
+      "contradiction": 0.996,
+      "entailment": 0.997,
+      "neutral": 0.998
+    },
+    "flag": "marked false but lecture seems to support it",
+    "judge": "FALSE",
+    "evidence": "The segment states that registers and cache are volatile, not non-volatile.",
+    "judge_agrees": true,
+    "nli_pass": false
+  }
+]

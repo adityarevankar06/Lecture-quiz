@@ -1,0 +1,32 @@
+lecture1_rating_sheet
+id,segment,statement,answer,relevant,clear,correct,conceptual
+1,0,Mac OS is used on iPhones.,FALSE,1,1,1,1
+2,0,Operating systems provide a basis for application programs and act as an intermediary between computer users and computer hardware.,TRUE,1,1,1,1
+3,0,Ubuntu is a proprietary operating system.,FALSE,1,1,1,0
+5,1,The CPU is part of the computer hardware and is responsible for executing instructions from memory.,TRUE,1,1,1,1
+12,2,Speakers are an example of an input device used to receive sound input from the user.,FALSE,1,1,1,0
+13,2,Input devices are necessary for a computer system to function without any output devices.,TRUE,1,1,1,1
+14,2,"Output devices are essential for a computer system to provide feedback to the user, such as displaying text or images.",TRUE,1,1,1,0
+17,3,Operating system is a type of application software that manages hardware resources and provides a platform for running other software.,FALSE,1,1,1,1
+26,5,Users can use application software like web browsers and word processors to perform specific tasks.,TRUE,1,1,1,1
+27,5,Google Chrome is an example of a web browser.,TRUE,1,1,1,1
+28,5,Word processors are a type of system software.,FALSE,1,1,1,0
+31,6,"Without an operating system, a user can directly run application software without any instructions to the hardware.",FALSE,1,1,1,1
+32,6,The computer hardware can automatically load and run application software without any user intervention in the absence of an operating system.,FALSE,1,1,1,1
+34,6,"Without an operating system, the computer hardware can directly interpret and execute user commands for application software.",FALSE,1,1,1,0
+35,7,Users need to write source code to interact with the computer hardware for basic tasks in the absence of an operating system.,TRUE,1,1,1,1
+37,7,An operating system acts as a barrier between the user and the computer hardware.,FALSE,1,1,1,1
+38,7,"Without an operating system, users can easily perform complex tasks on a computer.",FALSE,1,1,1,1
+41,8,The user must manually instruct the hardware to save a file when using an application without an operating system.,TRUE,1,1,1,1
+43,8,"The operating system is responsible for managing the display of the application and handling user input, but not for saving files.",FALSE,1,1,1,1
+45,9,An operating system directly controls the hardware without any application programs running.,FALSE,1,1,1,1
+47,9,The primary function of an operating system is to manage user interfaces exclusively.,FALSE,1,1,1,0
+51,10,"The operating system allocates hardware resources based on the needs of the software, not the users.",FALSE,1,1,1,1
+54,10,"The operating system's main function is to manage user interactions, not hardware resources.",FALSE,1,1,1,1
+57,11,The operating system manages memory and storage by allocating resources to different processes in an efficient manner.,TRUE,1,1,1,1
+58,11,Memory management is solely the responsibility of the operating system and does not involve the user in any way.,FALSE,1,1,1,0
+59,11,"The operating system ensures that all users get an equal share of memory, regardless of the number of processes running.",FALSE,1,1,1,0
+63,12,"Efficiency in an operating system is about managing memory allocation and storage, not about the speed of processes.",FALSE,1,1,1,1
+65,13,An operating system is primarily designed to increase the complexity of resource management for users.,FALSE,1,1,1,1
+67,13,Memory management is one of the functions of an operating system to ensure efficient use of resources.,TRUE,1,1,1,1
+69,13,Operating systems are designed to manage resources exclusively for a single user at a time.,FALSE,1,1,1,0
