@@ -6,7 +6,7 @@ from sentence_transformers import SentenceTransformer
 WINDOW = 3          # lines compared on each side of a candidate boundary
 MIN_WORDS = 120     # no chunk smaller than this
 MAX_WORDS = 350     # force a split beyond this
-SKIP_SECONDS = 55   # skip course-intro chatter at the start
+SKIP_SECONDS = 0   # skip course-intro chatter at the start
 K = 0.5             # lower = more boundaries
 
 src = Path(sys.argv[1])
