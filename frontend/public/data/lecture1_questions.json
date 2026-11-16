@@ -1,0 +1,1002 @@
+[
+  {
+    "statement": "Operating systems like Windows and Linux are primarily used for smartphones and tablets.",
+    "answer": false,
+    "explanation": "The lecture mentions that Windows and Linux are used for desktops and laptops, not primarily for smartphones and tablets.",
+    "concept": "Role of operating systems in different devices",
+    "difficulty": "medium",
+    "segment_id": 0,
+    "start": 58.48,
+    "end": 124.96,
+    "nli": {
+      "contradiction": 0.983,
+      "entailment": 0.001,
+      "neutral": 0.999
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment mentions that Android is used for mobile devices, but it does not state that Windows and Linux are primarily used for smartphones and tablets.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Operating systems like Linux and Ubuntu are open source, while Windows and Mac OS are proprietary.",
+    "answer": true,
+    "explanation": "The lecture mentions that Linux and Ubuntu are open source operating systems, contrasting with the fact that Windows and Mac OS are not explicitly stated as open source.",
+    "concept": "Open source vs proprietary operating systems",
+    "difficulty": "easy",
+    "segment_id": 0,
+    "start": 58.48,
+    "end": 124.96,
+    "nli": {
+      "contradiction": 0.766,
+      "entailment": 0.804,
+      "neutral": 0.999
+    },
+    "flag": null,
+    "judge": "TRUE",
+    "evidence": "The segment states that Linux and Ubuntu are open source operating systems.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Monitors and speakers are considered input devices because they receive data from the computer and display or play it back to the user.",
+    "answer": false,
+    "explanation": "Monitors and speakers are output devices because they provide visual and audio output to the user, not input.",
+    "concept": "roles of input and output devices",
+    "difficulty": "easy",
+    "segment_id": 2,
+    "start": 186.48,
+    "end": 230.72,
+    "nli": {
+      "contradiction": 0.988,
+      "entailment": 0.198,
+      "neutral": 0.997
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "Monitors and speakers are output devices, not input devices.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Compilers are used to create the final executable files that can be run on a computer.",
+    "answer": false,
+    "explanation": "Compilers are used to translate source code into machine code, but they do not create the final executable files. That is typically done by a linker or an operating system.",
+    "concept": "Roles of system components",
+    "difficulty": "medium",
+    "segment_id": 4,
+    "start": 282.64,
+    "end": 328.04,
+    "nli": {
+      "contradiction": 0.992,
+      "entailment": 0.01,
+      "neutral": 0.996
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment states that compilers are used for writing computer code, not for creating final executable files.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Web browsers directly interact with hardware to display web content.",
+    "answer": false,
+    "explanation": "Web browsers are application software and do not directly interact with hardware; they interact with system software to display web content.",
+    "concept": "interaction between application software and hardware",
+    "difficulty": "medium",
+    "segment_id": 5,
+    "start": 328.64,
+    "end": 381.36,
+    "nli": {
+      "contradiction": 0.968,
+      "entailment": 0.277,
+      "neutral": 0.998
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "Web browsers are softwares that enable you to browse the web, not directly interact with hardware.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Without an operating system, the user can directly load and run application programs on the computer hardware.",
+    "answer": true,
+    "explanation": "The segment explains that in the absence of an operating system, the user must explicitly tell the computer hardware to load and run application programs.",
+    "concept": "Role of the operating system in loading applications",
+    "difficulty": "easy",
+    "segment_id": 6,
+    "start": 381.8,
+    "end": 437.28,
+    "nli": {
+      "contradiction": 0.997,
+      "entailment": 0.97,
+      "neutral": 0.904
+    },
+    "flag": null,
+    "judge": "TRUE",
+    "evidence": "The segment explains that without an operating system, the user has to explicitly tell the computer hardware to load and run application programs like Microsoft Word.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Without an operating system, the user can directly interact with the hardware to perform tasks such as typing and displaying text.",
+    "answer": true,
+    "explanation": "The segment describes the user's direct interaction with the hardware to perform tasks, such as loading an application and typing, without an operating system to mediate.",
+    "concept": "User interaction with hardware in the absence of an operating system",
+    "difficulty": "easy",
+    "segment_id": 6,
+    "start": 381.8,
+    "end": 437.28,
+    "nli": {
+      "contradiction": 0.998,
+      "entailment": 0.921,
+      "neutral": 0.995
+    },
+    "flag": null,
+    "judge": "TRUE",
+    "evidence": "The segment explains that without an operating system, the user must explicitly tell the computer hardware what to do, including typing and displaying text.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Without an operating system, users can easily perform tasks by directly interacting with the hardware.",
+    "answer": false,
+    "explanation": "The segment states that without an operating system, users must manually instruct the hardware for each task, which is not easy or straightforward.",
+    "concept": "Role of the operating system in task execution",
+    "difficulty": "medium",
+    "segment_id": 7,
+    "start": 437.56,
+    "end": 515.12,
+    "nli": {
+      "contradiction": 0.999,
+      "entailment": 0.001,
+      "neutral": 0.478
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment explains that without an operating system, users would have to manually tell the computer hardware what to do, which is tedious and difficult.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "An operating system acts as an intermediary between the user and the hardware to simplify task execution.",
+    "answer": true,
+    "explanation": "The segment mentions that the operating system resides between the hardware and the user, acting as an intermediary to make task execution easier.",
+    "concept": "Function of the operating system",
+    "difficulty": "easy",
+    "segment_id": 7,
+    "start": 437.56,
+    "end": 515.12,
+    "nli": {
+      "contradiction": 0.055,
+      "entailment": 0.882,
+      "neutral": 0.999
+    },
+    "flag": null,
+    "judge": "TRUE",
+    "evidence": "The segment states that the operating system acts as an intermediary between the computer hardware and the user to simplify task execution.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "When a user types text in Microsoft Word, the operating system is responsible for displaying the text on the screen and saving it to the hard drive.",
+    "answer": true,
+    "explanation": "The operating system handles the display of text on the screen and the saving of the document to the hard drive.",
+    "concept": "Operating system roles in user interaction and file management",
+    "difficulty": "easy",
+    "segment_id": 8,
+    "start": 515.36,
+    "end": 602.6,
+    "nli": {
+      "contradiction": 0.002,
+      "entailment": 0.904,
+      "neutral": 0.999
+    },
+    "flag": null,
+    "judge": "TRUE",
+    "evidence": "The segment explains that the operating system tells the hardware what to do so that typed text is displayed on the screen and tells the hardware where to save it and how to save it.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Without an operating system, a user can still open and use Microsoft Word by directly instructing the computer hardware.",
+    "answer": false,
+    "explanation": "Without an operating system, a user would need to manually instruct the computer hardware for every task, which is tedious and difficult.",
+    "concept": "Necessity of an operating system for user interaction",
+    "difficulty": "medium",
+    "segment_id": 8,
+    "start": 515.36,
+    "end": 602.6,
+    "nli": {
+      "contradiction": 0.999,
+      "entailment": 0.001,
+      "neutral": 0.997
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment explains that the operating system takes care of opening and using Microsoft Word, not the user directly instructing the hardware.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "The operating system's main role is to provide a user interface for application software, but it does not handle the actual tasks performed by the software.",
+    "answer": false,
+    "explanation": "The operating system not only provides a user interface but also manages and facilitates the tasks performed by the application software.",
+    "concept": "Operating system's comprehensive role in managing tasks",
+    "difficulty": "hard",
+    "segment_id": 8,
+    "start": 515.36,
+    "end": 602.6,
+    "nli": {
+      "contradiction": 0.993,
+      "entailment": 0.004,
+      "neutral": 0.996
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment explains that the operating system handles many tasks, not just providing a user interface.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "An operating system acts as an intermediary between users and hardware to simplify the use of computers.",
+    "answer": true,
+    "explanation": "The lecture mentions that the operating system acts as an intermediary between the computer user and the computer hardware, making the process of computation and the usage of computers seamless and easy for the users.",
+    "concept": "Intermediary role of an operating system",
+    "difficulty": "easy",
+    "segment_id": 9,
+    "start": 602.84,
+    "end": 729.56,
+    "nli": {
+      "contradiction": 0.012,
+      "entailment": 0.985,
+      "neutral": 0.999
+    },
+    "flag": null,
+    "judge": "TRUE",
+    "evidence": "The segment states that the operating system acts as an intermediary between the computer user and the computer hardware, making the process of computation and the usage of computers seamless and very easy for the users.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Batch operating systems are designed to handle multiple users simultaneously, unlike time-sharing systems.",
+    "answer": false,
+    "explanation": "The lecture does not provide details on the differences between batch and time-sharing systems. Batch systems process a series of jobs without direct user interaction, while time-sharing systems allow multiple users to interact with the system simultaneously.",
+    "concept": "Differences between batch and time-sharing systems",
+    "difficulty": "medium",
+    "segment_id": 9,
+    "start": 602.84,
+    "end": 729.56,
+    "nli": {
+      "contradiction": 0.594,
+      "entailment": 0.009,
+      "neutral": 0.998
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment does not compare batch operating systems with time-sharing systems regarding user handling.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "The operating system allocates resources based on the user's preference and not on the current demand for those resources.",
+    "answer": false,
+    "explanation": "The operating system allocates resources based on current demand and efficiency, not just user preference.",
+    "concept": "Resource allocation",
+    "difficulty": "medium",
+    "segment_id": 11,
+    "start": 778.24,
+    "end": 827.28,
+    "nli": {
+      "contradiction": 0.997,
+      "entailment": 0.001,
+      "neutral": 0.999
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment states that the operating system allocates resources in a good manner, implying it considers efficiency rather than user preference.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Convenience is the first goal of an operating system because it makes the hardware more accessible to users.",
+    "answer": true,
+    "explanation": "The operating system simplifies the interaction between users and hardware, making it more convenient for users to perform tasks.",
+    "concept": "Role of convenience in the operating system's goals",
+    "difficulty": "easy",
+    "segment_id": 12,
+    "start": 827.6,
+    "end": 884.72,
+    "nli": {
+      "contradiction": 0.008,
+      "entailment": 0.989,
+      "neutral": 1.0
+    },
+    "flag": null,
+    "judge": "TRUE",
+    "evidence": "The segment states that the first goal of an operating system is to provide convenience, which makes it easy for users to communicate with computer hardware.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Without an operating system, users can still efficiently manage hardware resources manually.",
+    "answer": false,
+    "explanation": "The segment states that managing resources manually would be difficult and inefficient.",
+    "concept": "Resource management",
+    "difficulty": "medium",
+    "segment_id": 13,
+    "start": 885.04,
+    "end": 993.6,
+    "nli": {
+      "contradiction": 0.994,
+      "entailment": 0.002,
+      "neutral": 0.989
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment states that managing resources manually is very tough and inefficient.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Operating systems are primarily designed for efficiency, not convenience.",
+    "answer": false,
+    "explanation": "The segment mentions that most operating systems are designed for both convenience and efficiency.",
+    "concept": "Design goals of operating systems",
+    "difficulty": "easy",
+    "segment_id": 13,
+    "start": 885.04,
+    "end": 993.6,
+    "nli": {
+      "contradiction": 0.999,
+      "entailment": 0.002,
+      "neutral": 0.993
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment states that most operating systems are designed for both convenience and efficiency.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "The operating system's main function is to provide a user interface, not to manage hardware resources.",
+    "answer": false,
+    "explanation": "The segment explains that the operating system manages hardware resources and acts as an intermediary between users and hardware.",
+    "concept": "Operating system functions",
+    "difficulty": "hard",
+    "segment_id": 13,
+    "start": 885.04,
+    "end": 993.6,
+    "nli": {
+      "contradiction": 0.981,
+      "entailment": 0.001,
+      "neutral": 0.997
+    },
+    "flag": null,
+    "judge": "FALSE",
+    "evidence": "The segment explains that the operating system manages resources and memory efficiently, which contradicts the statement.",
+    "judge_agrees": true,
+    "nli_pass": true
+  },
+  {
+    "statement": "Mac OS is used in iPhones and iPads.",
+    "answer": false,
+    "explanation": "The lecture states that Mac OS is used in Apple laptops and MacBooks, not in iPhones and iPads, which use iOS.",
+    "concept": "Operating systems used in different Apple devices",
+    "difficulty": "medium",
+    "segment_id": 0,
+    "start": 58.48,
+    "end": 124.96,
+    "nli": {
+      "contradiction": 0.979,
+      "entailment": 0.984,
+      "neutral": 0.999
+    },
+    "flag": "marked false but lecture seems to support it",
+    "judge": "FALSE",
+    "evidence": "The segment states that Mac OS is used in iPhones, but not iPads.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "The role of an operating system is to provide a basis for application programs and act as an intermediary between the user and hardware, which is why it is essential for any computer to function.",
+    "answer": true,
+    "explanation": "The lecture explains that an operating system serves as a basis for application programs and acts as an intermediary between the user and hardware, highlighting its importance.",
+    "concept": "Importance and roles of operating systems",
+    "difficulty": "easy",
+    "segment_id": 0,
+    "start": 58.48,
+    "end": 124.96,
+    "nli": {
+      "contradiction": 0.002,
+      "entailment": 0.007,
+      "neutral": 0.999
+    },
+    "flag": "absolute word",
+    "judge": "TRUE",
+    "evidence": "The segment states that an operating system provides a basis for application programs and acts as an intermediary between the user and computer hardware.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "The CPU is responsible for storing data and programs permanently.",
+    "answer": false,
+    "explanation": "The CPU processes data and executes programs, but it does not store them permanently. That is the role of memory and storage devices.",
+    "concept": "Roles of CPU and memory",
+    "difficulty": "medium",
+    "segment_id": 1,
+    "start": 125.16,
+    "end": 186.44,
+    "nli": {
+      "contradiction": 0.495,
+      "entailment": 0.004,
+      "neutral": 0.985
+    },
+    "flag": "false statement not clearly contradicted (check manually)",
+    "judge": "FALSE",
+    "evidence": "The segment states that CPU is a central processing unit, not responsible for storing data and programs permanently.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "The primary memory is used for long-term storage of data and programs.",
+    "answer": false,
+    "explanation": "Primary memory, like RAM, is used for temporary storage, while secondary memory is used for long-term storage.",
+    "concept": "Differences between primary and secondary memory",
+    "difficulty": "easy",
+    "segment_id": 1,
+    "start": 125.16,
+    "end": 186.44,
+    "nli": {
+      "contradiction": 0.01,
+      "entailment": 0.001,
+      "neutral": 0.998
+    },
+    "flag": "false statement not clearly contradicted (check manually)",
+    "judge": "FALSE",
+    "evidence": "The segment states that primary memory like RAM is for the CPU, not long-term storage.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Microphones are examples of output devices because they are used to produce sound or visual output.",
+    "answer": false,
+    "explanation": "Microphones are input devices that capture sound and convert it into digital data, not output devices.",
+    "concept": "roles of input and output devices",
+    "difficulty": "easy",
+    "segment_id": 2,
+    "start": 186.48,
+    "end": 230.72,
+    "nli": {
+      "contradiction": 0.034,
+      "entailment": 0.008,
+      "neutral": 0.997
+    },
+    "flag": "false statement not clearly contradicted (check manually)",
+    "judge": "FALSE",
+    "evidence": "The segment states that microphones are input devices, not output devices.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Keyboards and mice are examples of input devices because they allow users to provide commands and data to the computer.",
+    "answer": true,
+    "explanation": "Keyboards and mice are input devices that enable users to input commands and data into the computer.",
+    "concept": "examples of input devices",
+    "difficulty": "easy",
+    "segment_id": 2,
+    "start": 186.48,
+    "end": 230.72,
+    "nli": {
+      "contradiction": 0.011,
+      "entailment": 0.003,
+      "neutral": 0.999
+    },
+    "flag": "true statement not supported by lecture",
+    "judge": "TRUE",
+    "evidence": "The segment states that keyboards and mouse are examples of input devices.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "The role of input devices is to process and display data on the screen or through speakers.",
+    "answer": false,
+    "explanation": "The role of input devices is to provide data and commands to the computer, not to process or display data.",
+    "concept": "roles of input devices",
+    "difficulty": "medium",
+    "segment_id": 2,
+    "start": 186.48,
+    "end": 230.72,
+    "nli": {
+      "contradiction": 0.228,
+      "entailment": 0.986,
+      "neutral": 0.997
+    },
+    "flag": "marked false but lecture seems to support it",
+    "judge": "FALSE",
+    "evidence": "The segment states that input devices are used for giving input into the system, not for processing and displaying data.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Application software can directly modify or give commands to the computer hardware.",
+    "answer": false,
+    "explanation": "Application software is used to perform specific tasks and cannot directly modify or give commands to the computer hardware; this is the role of system software.",
+    "concept": "Roles of system software and application software",
+    "difficulty": "medium",
+    "segment_id": 3,
+    "start": 231.32,
+    "end": 282.52,
+    "nli": {
+      "contradiction": 0.01,
+      "entailment": 0.993,
+      "neutral": 0.996
+    },
+    "flag": "marked false but lecture seems to support it",
+    "judge": "FALSE",
+    "evidence": "Application programs are used to perform a specific task and can be directly used by the user, not to directly modify or give commands to the computer hardware.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Without an operating system, application programs would still be able to perform their specific tasks.",
+    "answer": false,
+    "explanation": "Application programs rely on the operating system to interact with the hardware and perform their tasks, so they cannot function without it.",
+    "concept": "Dependence of application programs on the operating system",
+    "difficulty": "medium",
+    "segment_id": 3,
+    "start": 231.32,
+    "end": 282.52,
+    "nli": {
+      "contradiction": 0.083,
+      "entailment": 0.016,
+      "neutral": 0.999
+    },
+    "flag": "false statement not clearly contradicted (check manually)",
+    "judge": "FALSE",
+    "evidence": "The segment suggests that we should assume the operating system is not there, implying it is necessary for application programs to function.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "System software is used to perform specific tasks for the user, while application software is used to interact with the hardware.",
+    "answer": false,
+    "explanation": "System software is used to directly modify or give commands to the computer hardware, while application software performs specific tasks for the user.",
+    "concept": "Roles of system software and application software",
+    "difficulty": "easy",
+    "segment_id": 3,
+    "start": 231.32,
+    "end": 282.52,
+    "nli": {
+      "contradiction": 0.011,
+      "entailment": 0.969,
+      "neutral": 0.993
+    },
+    "flag": "marked false but lecture seems to support it",
+    "judge": "FALSE",
+    "evidence": "System software is used to directly modify or give commands to hardware, while application software is used to perform specific tasks for the user.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Application programs are a type of system software.",
+    "answer": false,
+    "explanation": "Application programs are a type of application software, not system software.",
+    "concept": "Classification of software",
+    "difficulty": "easy",
+    "segment_id": 3,
+    "start": 231.32,
+    "end": 282.52,
+    "nli": {
+      "contradiction": 0.345,
+      "entailment": 0.996,
+      "neutral": 0.995
+    },
+    "flag": "marked false but lecture seems to support it",
+    "judge": "FALSE",
+    "evidence": "The segment states that application programs are different from system software.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Text editors are used for creating and modifying text files, but not for running programs.",
+    "answer": true,
+    "explanation": "Text editors are designed for writing and editing text, not for executing programs.",
+    "concept": "Functions of software",
+    "difficulty": "easy",
+    "segment_id": 4,
+    "start": 282.64,
+    "end": 328.04,
+    "nli": {
+      "contradiction": 0.987,
+      "entailment": 0.001,
+      "neutral": 0.985
+    },
+    "flag": "true statement not supported by lecture",
+    "judge": "TRUE",
+    "evidence": "The segment states that text editors are used for modifying or writing text, which supports the statement.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Without compilers, we cannot write any code in languages like C++ or Java.",
+    "answer": false,
+    "explanation": "While compilers are essential for translating source code into machine code, it is possible to write code in languages like C++ or Java without using a compiler, as long as you have an interpreter or an environment that supports these languages without compilation.",
+    "concept": "Dependencies in software development",
+    "difficulty": "medium",
+    "segment_id": 4,
+    "start": 282.64,
+    "end": 328.04,
+    "nli": {
+      "contradiction": 0.162,
+      "entailment": 0.001,
+      "neutral": 0.999
+    },
+    "flag": "absolute word",
+    "judge": "FALSE",
+    "evidence": "The segment states that compilers are used for writing computer code, but it does not imply that compilers are necessary to write code without them.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Spreadsheets are primarily used for storing and manipulating text data, similar to word processors.",
+    "answer": false,
+    "explanation": "Spreadsheets are mainly used for organizing and performing calculations on numerical data, not for storing and manipulating text data like word processors.",
+    "concept": "Differences between software types",
+    "difficulty": "easy",
+    "segment_id": 4,
+    "start": 282.64,
+    "end": 328.04,
+    "nli": {
+      "contradiction": 0.995,
+      "entailment": 0.978,
+      "neutral": 0.984
+    },
+    "flag": "marked false but lecture seems to support it",
+    "judge": "FALSE",
+    "evidence": "The segment states that spreadsheets are used for making tables or data or for making some calculations in your table or data, not primarily for storing and manipulating text data.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Word processors are essential for writing and formatting text documents, but they cannot perform calculations or handle numerical data.",
+    "answer": true,
+    "explanation": "Word processors are designed for text editing and formatting and do not have the capability to handle numerical data or perform calculations.",
+    "concept": "Specialized functions of software",
+    "difficulty": "easy",
+    "segment_id": 4,
+    "start": 282.64,
+    "end": 328.04,
+    "nli": {
+      "contradiction": 0.997,
+      "entailment": 0.0,
+      "neutral": 0.999
+    },
+    "flag": "true statement not supported by lecture",
+    "judge": "TRUE",
+    "evidence": "The segment states that word processors are used for making document files, but it does not mention any capability for performing calculations or handling numerical data.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Web browsers are a type of system software.",
+    "answer": false,
+    "explanation": "The segment clearly states that web browsers are application software, not system software.",
+    "concept": "difference between system and application software",
+    "difficulty": "medium",
+    "segment_id": 5,
+    "start": 328.64,
+    "end": 381.36,
+    "nli": {
+      "contradiction": 0.648,
+      "entailment": 0.95,
+      "neutral": 0.999
+    },
+    "flag": "marked false but lecture seems to support it",
+    "judge": "FALSE",
+    "evidence": "The segment describes web browsers as application programs, not system software.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "In the absence of an operating system, the user can instruct the computer hardware to display text on the monitor without loading any application.",
+    "answer": false,
+    "explanation": "The segment states that the user must first load the application (e.g., Microsoft Word) before typing and displaying text on the monitor. The user cannot directly instruct the hardware to display text without an application.",
+    "concept": "Dependency of text display on application loading",
+    "difficulty": "medium",
+    "segment_id": 6,
+    "start": 381.8,
+    "end": 437.28,
+    "nli": {
+      "contradiction": 0.998,
+      "entailment": 0.007,
+      "neutral": 0.989
+    },
+    "flag": "absolute word",
+    "judge": "FALSE",
+    "evidence": "The segment states that the user has to explicitly tell the computer hardware to load Microsoft Word into main memory before typing and displaying text on the monitor.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "The user can type text directly into the computer hardware without any application, and the hardware will automatically display it on the monitor.",
+    "answer": false,
+    "explanation": "The segment indicates that the user must explicitly instruct the hardware to display the text that they are typing, which implies that the hardware does not automatically display text without an application.",
+    "concept": "Explicit instructions required for text display",
+    "difficulty": "medium",
+    "segment_id": 6,
+    "start": 381.8,
+    "end": 437.28,
+    "nli": {
+      "contradiction": 0.999,
+      "entailment": 0.002,
+      "neutral": 0.323
+    },
+    "flag": "absolute word",
+    "judge": "FALSE",
+    "evidence": "The segment explains that the user has to explicitly tell the computer hardware what to do, including loading Microsoft Word and displaying typed text on the monitor.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "In the absence of an operating system, the user can load multiple applications simultaneously and perform tasks concurrently.",
+    "answer": false,
+    "explanation": "The segment does not mention the ability to load multiple applications simultaneously. It focuses on the process of loading a single application and performing tasks within it.",
+    "concept": "Concurrency of tasks without an operating system",
+    "difficulty": "hard",
+    "segment_id": 6,
+    "start": 381.8,
+    "end": 437.28,
+    "nli": {
+      "contradiction": 0.996,
+      "entailment": 0.8,
+      "neutral": 0.914
+    },
+    "flag": "marked false but lecture seems to support it",
+    "judge": "FALSE",
+    "evidence": "The segment only describes loading and using one application at a time without an operating system.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "The operating system allows users to save files without needing to write source code.",
+    "answer": true,
+    "explanation": "The segment explains that with an operating system, users can save files without manually instructing the hardware to do so, implying that source code is no longer needed for simple tasks.",
+    "concept": "Simplification of task execution with an operating system",
+    "difficulty": "easy",
+    "segment_id": 7,
+    "start": 437.56,
+    "end": 515.12,
+    "nli": {
+      "contradiction": 0.999,
+      "entailment": 0.001,
+      "neutral": 0.998
+    },
+    "flag": "true statement not supported by lecture",
+    "judge": "TRUE",
+    "evidence": "The segment explains that without an operating system, users would need to write source code for each task, including saving files, but with an operating system, this is automated.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "The operating system directly interacts with the hardware to perform specific tasks for the user, without the user's intervention.",
+    "answer": false,
+    "explanation": "The segment indicates that the operating system acts as an intermediary, but does not state that it performs tasks without user intervention.",
+    "concept": "Role of the operating system in task execution",
+    "difficulty": "hard",
+    "segment_id": 7,
+    "start": 437.56,
+    "end": 515.12,
+    "nli": {
+      "contradiction": 0.999,
+      "entailment": 0.924,
+      "neutral": 0.975
+    },
+    "flag": "marked false but lecture seems to support it",
+    "judge": "FALSE",
+    "evidence": "The segment explains that the operating system acts as an intermediary, requiring users to write source code for tasks, which contradicts the statement.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "The operating system must be manually started by the user before any application can be used.",
+    "answer": false,
+    "explanation": "The operating system starts automatically when a computer is turned on, not manually by the user.",
+    "concept": "Operating system boot process",
+    "difficulty": "medium",
+    "segment_id": 8,
+    "start": 515.36,
+    "end": 602.6,
+    "nli": {
+      "contradiction": 1.0,
+      "entailment": 0.0,
+      "neutral": 0.574
+    },
+    "flag": "absolute word",
+    "judge": "FALSE",
+    "evidence": "The segment states that the operating system opens applications for the user, such as Microsoft Word, without requiring manual start-up by the user.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "The operating system allocates memory for saving a document based on the user's typing speed.",
+    "answer": false,
+    "explanation": "The operating system allocates memory for saving a document based on the document's size and the available system resources, not the user's typing speed.",
+    "concept": "Operating system's role in memory management",
+    "difficulty": "easy",
+    "segment_id": 8,
+    "start": 515.36,
+    "end": 602.6,
+    "nli": {
+      "contradiction": 0.01,
+      "entailment": 0.799,
+      "neutral": 0.999
+    },
+    "flag": "marked false but lecture seems to support it",
+    "judge": "FALSE",
+    "evidence": "The segment states that the operating system allocates memory for saving a document, not based on typing speed, but as part of the saving process.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "An operating system's main function is to manage hardware resources and provide a basis for application programs, making the computer more user-friendly.",
+    "answer": true,
+    "explanation": "The lecture states that an operating system manages hardware resources and provides a basis for application programs, making the use of computers more seamless and easier for users.",
+    "concept": "Main function of an operating system",
+    "difficulty": "easy",
+    "segment_id": 9,
+    "start": 602.84,
+    "end": 729.56,
+    "nli": {
+      "contradiction": 0.005,
+      "entailment": 0.005,
+      "neutral": 1.0
+    },
+    "flag": "true statement not supported by lecture",
+    "judge": "TRUE",
+    "evidence": "The segment states that an operating system manages hardware resources and provides a basis for application programs, making the process of computation and usage of computers seamless and easy for users.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Real-time operating systems prioritize multitasking and handling multiple users simultaneously over single-tasking and single-user environments.",
+    "answer": false,
+    "explanation": "The lecture does not provide specific details about real-time operating systems. Real-time systems prioritize timely response to events and are designed for applications where timely responses are critical, often with single-tasking and single-user environments.",
+    "concept": "Characteristics of real-time operating systems",
+    "difficulty": "medium",
+    "segment_id": 9,
+    "start": 602.84,
+    "end": 729.56,
+    "nli": {
+      "contradiction": 0.051,
+      "entailment": 0.022,
+      "neutral": 0.998
+    },
+    "flag": "false statement not clearly contradicted (check manually)",
+    "judge": "FALSE",
+    "evidence": "The segment does not mention real-time operating systems prioritizing multitasking and handling multiple users simultaneously. Instead, it lists real-time operating systems as one of the types of operating systems without providing details about their specific characteristics.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "The operating system acts as an intermediary to make the use of computers more seamless and easier.",
+    "answer": true,
+    "explanation": "The segment states that the operating system acts as an intermediary between users and application programs, making the use of computers more seamless and easier.",
+    "concept": "Intermediary role",
+    "difficulty": "easy",
+    "segment_id": 10,
+    "start": 729.68,
+    "end": 778.24,
+    "nli": {
+      "contradiction": 0.004,
+      "entailment": 0.017,
+      "neutral": 0.998
+    },
+    "flag": "true statement not supported by lecture",
+    "judge": "TRUE",
+    "evidence": "The segment states that the OS acts as an interface between the user and the hardware, making the use of computers more seamless and easier.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "The operating system ensures that each user gets an equal share of the computer's resources.",
+    "answer": false,
+    "explanation": "The operating system allocates resources based on demand and efficiency, not necessarily equally to each user.",
+    "concept": "Resource allocation fairness",
+    "difficulty": "hard",
+    "segment_id": 11,
+    "start": 778.24,
+    "end": 827.28,
+    "nli": {
+      "contradiction": 0.482,
+      "entailment": 0.008,
+      "neutral": 0.999
+    },
+    "flag": "false statement not clearly contradicted (check manually)",
+    "judge": "FALSE",
+    "evidence": "The segment states that the operating system allocates resources in a good manner, not necessarily equally.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "The operating system manages memory by deciding where to store data, whether in main memory or secondary memory.",
+    "answer": true,
+    "explanation": "The operating system is responsible for managing memory, deciding where to store data based on factors like efficiency and current usage.",
+    "concept": "Memory management decision-making",
+    "difficulty": "easy",
+    "segment_id": 11,
+    "start": 778.24,
+    "end": 827.28,
+    "nli": {
+      "contradiction": 0.027,
+      "entailment": 0.029,
+      "neutral": 0.999
+    },
+    "flag": "true statement not supported by lecture",
+    "judge": "TRUE",
+    "evidence": "The segment states that the operating system manages memory and explains that data is stored in either main memory or secondary memory.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Without an operating system, users would find it much easier to directly control hardware resources.",
+    "answer": false,
+    "explanation": "The operating system makes it easier for users to interact with hardware, not the other way around. Without an operating system, users would have to deal with low-level hardware directly, which would be more difficult and error-prone.",
+    "concept": "Role of the operating system in user interaction",
+    "difficulty": "medium",
+    "segment_id": 12,
+    "start": 827.6,
+    "end": 884.72,
+    "nli": {
+      "contradiction": 0.03,
+      "entailment": 0.978,
+      "neutral": 0.999
+    },
+    "flag": "marked false but lecture seems to support it",
+    "judge": "FALSE",
+    "evidence": "The segment states that without an operating system, executing even the smallest of tasks would be much tougher for the user.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "An operating system is designed to prioritize user convenience over hardware efficiency.",
+    "answer": false,
+    "explanation": "While user convenience is a goal, the operating system also aims for efficiency. The two are not mutually exclusive, and the system balances both to provide a good user experience.",
+    "concept": "Misconception about the trade-off between convenience and efficiency",
+    "difficulty": "medium",
+    "segment_id": 12,
+    "start": 827.6,
+    "end": 884.72,
+    "nli": {
+      "contradiction": 0.004,
+      "entailment": 0.123,
+      "neutral": 0.999
+    },
+    "flag": "false statement not clearly contradicted (check manually)",
+    "judge": "FALSE",
+    "evidence": "The segment states that convenience is the first goal, but it does not prioritize it over efficiency.",
+    "judge_agrees": true,
+    "nli_pass": false
+  },
+  {
+    "statement": "Operating systems are designed to handle complex tasks, making computation easier for users.",
+    "answer": true,
+    "explanation": "The segment states that operating systems are designed to make computation easy for users.",
+    "concept": "Design goals of operating systems",
+    "difficulty": "easy",
+    "segment_id": 13,
+    "start": 885.04,
+    "end": 993.6,
+    "nli": {
+      "contradiction": 0.989,
+      "entailment": 0.002,
+      "neutral": 0.999
+    },
+    "flag": "true statement not supported by lecture",
+    "judge": "TRUE",
+    "evidence": "The segment explains that operating systems are designed to provide efficient usage of the system, making computation easy for users.",
+    "judge_agrees": true,
+    "nli_pass": false
+  }
+]

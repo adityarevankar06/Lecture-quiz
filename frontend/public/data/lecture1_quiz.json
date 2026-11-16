@@ -1,0 +1,160 @@
+[
+  {
+    "id": "lecture1-stop-1",
+    "time": 282.52,
+    "seg_start": 58.48,
+    "segment_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "questions": [
+      {
+        "id": "lecture1-q0",
+        "segment_id": 0,
+        "statement": "Operating systems like Windows and Linux are primarily used for smartphones and tablets.",
+        "answer": false,
+        "explanation": "The lecture mentions that Windows and Linux are used for desktops and laptops, not primarily for smartphones and tablets.",
+        "concept": "Role of operating systems in different devices",
+        "difficulty": "medium"
+      },
+      {
+        "id": "lecture1-q2",
+        "segment_id": 2,
+        "statement": "Monitors and speakers are considered input devices because they receive data from the computer and display or play it back to the user.",
+        "answer": false,
+        "explanation": "Monitors and speakers are output devices because they provide visual and audio output to the user, not input.",
+        "concept": "roles of input and output devices",
+        "difficulty": "easy"
+      },
+      {
+        "id": "lecture1-q26",
+        "segment_id": 3,
+        "statement": "Application software can directly modify or give commands to the computer hardware.",
+        "answer": false,
+        "explanation": "Application software is used to perform specific tasks and cannot directly modify or give commands to the computer hardware; this is the role of system software.",
+        "concept": "Roles of system software and application software",
+        "difficulty": "medium"
+      }
+    ]
+  },
+  {
+    "id": "lecture1-stop-2",
+    "time": 515.12,
+    "seg_start": 282.64,
+    "segment_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "questions": [
+      {
+        "id": "lecture1-q3",
+        "segment_id": 4,
+        "statement": "Compilers are used to create the final executable files that can be run on a computer.",
+        "answer": false,
+        "explanation": "Compilers are used to translate source code into machine code, but they do not create the final executable files. That is typically done by a linker or an operating system.",
+        "concept": "Roles of system components",
+        "difficulty": "medium"
+      },
+      {
+        "id": "lecture1-q5",
+        "segment_id": 6,
+        "statement": "Without an operating system, the user can directly load and run application programs on the computer hardware.",
+        "answer": true,
+        "explanation": "The segment explains that in the absence of an operating system, the user must explicitly tell the computer hardware to load and run application programs.",
+        "concept": "Role of the operating system in loading applications",
+        "difficulty": "easy"
+      },
+      {
+        "id": "lecture1-q8",
+        "segment_id": 7,
+        "statement": "An operating system acts as an intermediary between the user and the hardware to simplify task execution.",
+        "answer": true,
+        "explanation": "The segment mentions that the operating system resides between the hardware and the user, acting as an intermediary to make task execution easier.",
+        "concept": "Function of the operating system",
+        "difficulty": "easy"
+      }
+    ]
+  },
+  {
+    "id": "lecture1-stop-3",
+    "time": 729.56,
+    "seg_start": 515.36,
+    "segment_ids": [
+      8,
+      9
+    ],
+    "questions": [
+      {
+        "id": "lecture1-q9",
+        "segment_id": 8,
+        "statement": "When a user types text in Microsoft Word, the operating system is responsible for displaying the text on the screen and saving it to the hard drive.",
+        "answer": true,
+        "explanation": "The operating system handles the display of text on the screen and the saving of the document to the hard drive.",
+        "concept": "Operating system roles in user interaction and file management",
+        "difficulty": "easy"
+      },
+      {
+        "id": "lecture1-q13",
+        "segment_id": 9,
+        "statement": "Batch operating systems are designed to handle multiple users simultaneously, unlike time-sharing systems.",
+        "answer": false,
+        "explanation": "The lecture does not provide details on the differences between batch and time-sharing systems. Batch systems process a series of jobs without direct user interaction, while time-sharing systems allow multiple users to interact with the system simultaneously.",
+        "concept": "Differences between batch and time-sharing systems",
+        "difficulty": "medium"
+      },
+      {
+        "id": "lecture1-q11",
+        "segment_id": 8,
+        "statement": "The operating system's main role is to provide a user interface for application software, but it does not handle the actual tasks performed by the software.",
+        "answer": false,
+        "explanation": "The operating system not only provides a user interface but also manages and facilitates the tasks performed by the application software.",
+        "concept": "Operating system's comprehensive role in managing tasks",
+        "difficulty": "hard"
+      }
+    ]
+  },
+  {
+    "id": "lecture1-stop-4",
+    "time": 993.6,
+    "seg_start": 729.68,
+    "segment_ids": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "questions": [
+      {
+        "id": "lecture1-q15",
+        "segment_id": 12,
+        "statement": "Convenience is the first goal of an operating system because it makes the hardware more accessible to users.",
+        "answer": true,
+        "explanation": "The operating system simplifies the interaction between users and hardware, making it more convenient for users to perform tasks.",
+        "concept": "Role of convenience in the operating system's goals",
+        "difficulty": "easy"
+      },
+      {
+        "id": "lecture1-q14",
+        "segment_id": 11,
+        "statement": "The operating system allocates resources based on the user's preference and not on the current demand for those resources.",
+        "answer": false,
+        "explanation": "The operating system allocates resources based on current demand and efficiency, not just user preference.",
+        "concept": "Resource allocation",
+        "difficulty": "medium"
+      },
+      {
+        "id": "lecture1-q45",
+        "segment_id": 11,
+        "statement": "The operating system ensures that each user gets an equal share of the computer's resources.",
+        "answer": false,
+        "explanation": "The operating system allocates resources based on demand and efficiency, not necessarily equally to each user.",
+        "concept": "Resource allocation fairness",
+        "difficulty": "hard"
+      }
+    ]
+  }
+]
